@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. This theme must be used by activities that inherit from AppCompatActivity. -->
+    <style name="Base.Theme.ExpenseTracker" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Primary brand color (Teal) -->
+        <item name="colorPrimary">#00796B</item>
+        <item name="colorPrimaryVariant">#004D40</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        <!-- Secondary color (Orange/Amber for highlights) -->
+        <item name="colorSecondary">#FF6F00</item>
+        <item name="colorSecondaryVariant">#FFB300</item>
+        <item name="colorOnSecondary">@android:color/black</item>
+
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+
+        <!-- Background and surface colors -->
+        <item name="android:colorBackground">#F5F5F5</item> <!-- Light gray background -->
+        <item name="colorSurface">@android:color/white</item>
+
+        <!-- Optional: set default font family if needed -->
+        <!-- <item name="android:fontFamily">sans-serif</item> -->
+    </style>
+
+    <!-- The main theme referenced in AndroidManifest.xml - Renaming for robustness -->
+    <style name="Theme.expense_tracker" parent="Base.Theme.ExpenseTracker" />
+</resources>
